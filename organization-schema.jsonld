@@ -1,0 +1,50 @@
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Carinspect",
+  "url": "https://carinspect.com.au",
+  "logo": "https://cdn.prod.website-files.com/63d3690da1dabc4267f407db/6437cf0d3fbb47a09deea5fd_carinspect%20logo.png",
+  "description": "Carinspect provides fast, independent, and comprehensive pre-purchase car inspections by fully qualified mechanics across Australia. Book online and receive instant reports for peace of mind when buying used cars.",
+  "email": "info@carinspect.com.au",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Level 4, 459 Church Street",
+    "addressLocality": "Richmond",
+    "addressRegion": "VIC",
+    "postalCode": "3121",
+    "addressCountry": "AU"
+  },
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "email": "info@carinspect.com.au",
+    "contactType": "customer service"
+  },
+  "sameAs": [
+    "https://www.linkedin.com/company/carinspect-com-au",
+    "https://www.instagram.com/carinspect_official/",
+    "https://www.facebook.com/carinspect.com.au"
+  ],
+  "areaServed": [
+    "NSW", "VIC", "ACT", "QLD", "WA", "SA", "NT", "TAS"
+  ],
+  "founder": [
+      {
+        "@type": "Person",
+        "name": "Zasch Weiler",
+        "sameAs": "https://au.linkedin.com/in/zasch-weiler-950666134"
+      },
+      {
+        "@type": "Person",
+        "name": "Paul Podbury",
+        "sameAs": "https://au.linkedin.com/in/paul-podbury-15ab56b"
+      }
+  ],
+  "hasMap": "https://maps.app.goo.gl/GPUyu5UjFAj7LAHG6",
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.5",
+    "reviewCount": "218"
+  }
+}
+</script>
